@@ -10,7 +10,8 @@ import org.junit.Ignore;
 import org.junit.Test;
 
 import org.goobi.api.rest.request.StanfordCreationRequest;
-import org.goobi.api.rest.response.CreationResponse;
+
+import io.goobi.workflow.api.workflow.response.CreationResponse;
 
 public class StanfordClientTest {
 
